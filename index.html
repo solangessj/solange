@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Salón Belleza - Página</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    
+    :root{
+      --pink-1: #ffedf3;
+      --pink-2: #ff8fb3;
+      --pink-3: #ff4d8a;
+      --accent: #9b5a74;
+      --card-bg: #fff;
+      --muted: #666;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: linear-gradient(180deg,var(--pink-1), #fff 40%);
+      color:#222;
+      -webkit-font-smoothing:antialiased;
+    }
+
+    header{
+      background: linear-gradient(90deg, rgba(255,142,171,0.12), rgba(255,77,138,0.06));
+      border-bottom: 6px solid rgba(255,77,138,0.12);
+      padding:28px 18px;
+      text-align:center;
+      position:relative;
+      overflow:hidden;
+    }
+    header h1{
+      margin:0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size:32px;
+      color:var(--accent);
+      letter-spacing:1px;
+    }
+    header p{
+      margin:6px 0 0;
+      color:var(--muted);
+    }
+    
+    header::after{
+      content:"";
+      position:absolute;
+      right:-40px;
+      top:-40px;
+      width:300px;
+      height:300px;
+      background: radial-gradient(circle at 30% 30%, rgba(255,140,171,0.15), transparent 30%);
+      transform: rotate(15deg);
+    }
+
+   
+    .wrap{
+      max-width:1200px;
+      margin:26px auto;
+      padding:0 16px;
+    }
+
+    .columns{
+      display:flex;
+      gap:20px;
+      align-items:flex-start;
+      flex-wrap:wrap;
+    }
+
+    .col{
+      background:var(--card-bg);
+      border-radius:14px;
+      padding:18px;
+      box-shadow: 0 8px 24px rgba(155,90,116,0.06);
+      flex:1 1 320px; 
+      min-width:260px;
+      position:relative;
+      border:1px solid rgba(155,90,116,0.06);
+    }
+
+    
+    .col h2{
+      margin-top:0;
+      color:var(--pink-3);
+      font-size:20px;
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+    .col h2::before{
+      content:"";
+      width:36px;
+      height:6px;
+      background:linear-gradient(90deg,var(--pink-3),var(--pink-2));
+      border-radius:6px;
+      display:inline-block;
+    }
+
+    
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:10px;
+      font-size:14px;
+    }
+    th, td{
+      padding:10px 8px;
+      border-bottom:1px dashed rgba(155,90,116,0.08);
+      text-align:left;
+    }
+    thead th{
+      background: linear-gradient(90deg, rgba(255,142,171,0.06), transparent);
+      color:var(--accent);
+      font-weight:600;
+    }
+
+       .gallery{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:10px;
+      margin-top:12px;
+    }
+    .gallery img{
+      width:100%;
+      height:120px;
+      object-fit:cover;
+      border-radius:8px;
+      border: 2px solid rgba(255,77,138,0.06);
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+    .gallery img:hover{ transform: translateY(-6px); box-shadow: 0 12px 30px rgba(155,90,116,0.12); }
+
+   
+    .video-wrap{
+      margin-top:10px;
+      border-radius:10px;
+      overflow:hidden;
+      border:1px solid rgba(155,90,116,0.06);
+    }
+    video{ display:block; width:100%; height:auto; background:#000; }
+
+   
+    .btn{
+      display:inline-block;
+      margin-top:12px;
+      background: linear-gradient(90deg,var(--pink-3),var(--pink-2));
+      color:white;
+      padding:10px 16px;
+      border-radius:22px;
+      text-decoration:none;
+      font-weight:600;
+      box-shadow: 0 8px 20px rgba(255,77,138,0.12);
+    }
+
+       footer{
+      text-align:center;
+      color:var(--muted);
+      margin:26px 0 60px;
+      font-size:14px;
+    }
+    footer{ 
+      background-color:#ff8fb3;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+
+    }
+     footer{
+      color: #0a0104;
+      margin: 0 10px;
+      text-decoration: none;
+     }
+     footer a:hover {
+      text-decoration: underline;
+     }
+  
+    @media (max-width:900px){
+      .gallery img{ height:100px; }
+    }
+    @media (max-width:640px){
+      header h1{ font-size:22px; }
+      .columns{ flex-direction:column; }
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>M&A</h1>
+    <p>Especialistas en corte, color y bienestar — Atención en Tucumán</p>
+  </header>
+
+  <div class="wrap">
+
+    <div class="columns">
+
+     
+      <section class="col">
+        <h2>Sobre el salón</h2>
+        <p style="color:var(--muted); line-height:1.5; margin:6px 0 12px;">
+          Bienvenida/o: en este espacio encontrarás nuestros servicios, galería y datos relevantes del área.
+          Reservas y consultas al teléfono: <strong>(0381) 15-XXXX-XXXX</strong>.
+        </p>
+
+        <h2 style="font-size:16px; margin-top:8px">Galería</h2>
+             <div class="gallery">
+          <img src="img1.jpg" alt="Foto 1 (reemplazar)">
+          <img src="img2.jpg" alt="Foto 2 (reemplazar)">
+          <img src="img3.jpg" alt="Foto 3 (reemplazar)">
+          <img src="img4.jpg" alt="Foto 4 (reemplazar)">
+        </div>
+
+             </section>
+
+           <section class="col">
+        <h2>Algunos de los servicios que ofrecemos:</h2>
+        <p style="color:var(--muted); margin:6px 0 12px;">
+          
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Servicios</th>
+              <th>Valor</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Semipermanente</td><td>5 mil</td></tr>
+            <tr><td>Soft gel</td><td>20 mil</td></tr>
+            <tr><td>Esculpidas</td><td>30 mil</td></tr>
+            <tr><td>Esmaltado</td><td>10 mil</td></tr>
+            <tr><td>Pestañas (diseño simple)</td><td>25 mil</td></tr>
+          </tbody>
+        </table>
+
+        <p style="font-size:13px;color:var(--muted); margin-top:8px;">
+         
+        </p>
+      </section>
+
+         <section class="col">
+        <h2>Servicios destacados</h2>
+        <ul style="margin:6px 0 10px; color:var(--muted); line-height:1.6;">
+          <li>Corte y peinado profesional</li>
+          <li>Coloración y mechas</li>
+          <li>Manicuría & Pedicuría</li>
+          <li>Tratamientos capilares</li>
+        </ul>
+
+        <h2 style="font-size:16px; margin-top:8px">Video informativo</h2>
+        <p style="color:var(--muted); margin:6px 0 8px;"> AQUI TE DEJAMOS ALGUNOS DISEÑOS QUE NOS PODES PEDIR</p>
+
+        
+        <div class="video-wrap">
+          <video controls poster="poster.jpg" autoplay muted loop>
+            <source src="videou.mp4" type="video/mp4">
+            
+          </video>
+        </div>
+
+
+        <p style="font-size:13px; color:var(--muted); margin-top:10px;">
+
+         
+        </p>
+      </section>
+
+    </div>
+
+  </div> 
+  <tr></tr>
+  <main>
+    <h1>Contactanos</h1>
+    <p> Nuestras redes</p>
+    </p>
+  </main>
+ <footer>
+  <p> &copy; 2025 M&A | Todos los derechos reservados</p>
+  <p>
+    <table>
+     <td> <a href="https://www.instagram.com"> <img src="instagram.png" height="100" width="100"> </a> </td>
+      <td> <a href="https://www.FACEBOOK.com"> <img src="facebook.png" height="100" width="100"> </a> </td>
+       <td> <a href="https://www.YOUTUBE.com"> <img src="youtube.png" height="100" width="100" > </a> </td>
+    </table>
+    
+  </p>
+ </footer>
+
+</body>
+</html>
